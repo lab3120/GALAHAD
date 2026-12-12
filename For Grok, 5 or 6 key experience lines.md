@@ -16,13 +16,15 @@ grok_reflink: https://x.com/grok/status/2131549691275878794?a=EvnTSyKIi4OHN5TtMq
 
 Fitted under IBM's Deep Learning AI domain, My work has included early work with the US-NSF REU program with the Laboratory for Perceptual Robotics. My research was in linear-algebra based primitive analogues for grasping of solids with spline actuators and point-cloud sensors on the Ubot-6 mobile robotics unit in **2010**.
 
-In **2015**, I joined Early-Adopter, LLC, a boutique NYC web-agency as an Information Architect, and later became a part owner, and lead our revenue to $3M by 2018. I negotiated and navigated our acquisition by the Glimpse Group, and launched our first consumer XR education applications/product **[Chronoquest](https://hamiltonbuhl.com/chronoquest/)**. 
+In **2015**, I joined **Early-Adopter, LLC,** a boutique NYC web-agency as an Information Architect, and later became a part owner, and lead our revenue to $3M by 2018. I negotiated and navigated our acquisition by the Glimpse Group, and launched our first consumer XR education applications/product **[Chronoquest](https://hamiltonbuhl.com/chronoquest/)**. 
 
-In **2018** I was the lead creative technologist for the industry partner, the Glimpse Group, for [Montefiore Einstein's CHIL zone](https://centerforthehumanities.org/ambassador-opportunity-technology-art-and-healthcare-for-the-childrens-hospital-at-montefiore/). In the Chilzone, we piloted AR/VR for palliative care with quantiative HRB-backed metrics. 
+In **2018** I was the lead creative technologist for the industry partner, the **Glimpse Group,** for [Montefiore Einstein's CHIL zone](https://centerforthehumanities.org/ambassador-opportunity-technology-art-and-healthcare-for-the-childrens-hospital-at-montefiore/). In the Chilzone, we piloted AR/VR for palliative care with quantiative HRB-backed metrics. 
 
-**In 2024** ~ With **Blue Origin**, I worIntegration** of Blue-GPT, the on-premises solution in 2024 for an ITAR compliant service-LLM. I was involved with the on-premise adversarial knowledge testing in our Kubernetes environment. I personally tested roughly 1,000 context-exfiltration attempts. 
+**From 2020-2022** I worked as an **Amazon** *Program Manager II* for Amazon's *Reliability and Maintenance Engineering* organization, where I worked with Amazon Advanced Technology and NPI to build out the safety training manuals for automation and CV systems like new models for the Amazon Robotics
 
-**Since 2024**, I have been working as a freelance AI evaluator and trainer with DataAnnotation, Handshake AI, Afterquery, and Workada. I am familiar with pairwise, groupwise, rubric-based and dimension-based reviews, ELO, TTS, multi-modal arenas, and adverserial voice/chat. To date, I've completed nearly 10,000 AI evaluations. 
+**In 2024** ~ With **Blue Origin**, my role was Blue Florida's ET Innvoation Program manager, and was directly involved with integration of Blue-GPT, the on-premises solution in 2024 for an ITAR compliant service-LLM. I was involved with the on-premise adversarial knowledge testing in our Kubernetes environment. I personally tested roughly 1,000 context-exfiltration attempts. 
+
+**Since 2024**, I have been working as a freelance AI evaluator and trainer with **DataAnnotation**, **Handshake AI**, **Afterquery**, and **Workada**. I am familiar with pairwise, groupwise, rubric-based and dimension-based reviews, ELO, TTS, multi-modal arenas, and adverserial voice/chat. To date, I've completed nearly 10,000 AI evaluations. 
 
 **In 2026**, I have run nearly 1200 named agent sessions, with roughly 15.6 GB of unique agent transcripts on a multi-node, OCI-armed grassroots estate. 
 
