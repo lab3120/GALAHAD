@@ -1,0 +1,6 @@
+# Word temporary owner/lock files
+~$*
+# Local OS and editor debris
+Thumbs.db
+Desktop.ini
+.DS_Store
