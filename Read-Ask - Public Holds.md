@@ -1,14 +1,21 @@
 ---
-title: "GALAHAD — Public Read-Ask Holds"
+title: GALAHAD — Public Read-Ask Holds
 doc_type: operating_note
 version: "0.1"
 date: 2026-12-11
 operator_id: yaboyartificer
 provisioning_model: unknown
-authoring_agents: [valo.Antigonus]
+authoring_agents:
+  - valo.Antigonus
 doc_provisioning: agent-provisioned
-human_audited: false
-tags: [up-jeffries, upjeffries, up_jeffries, read-ask, operator-3120-linkedin-irl, operator-3120-linkedin-url]
+human_audited: true
+tags:
+  - up-jeffries
+  - upjeffries
+  - up_jeffries
+  - read-ask
+  - operator-3120-linkedin-irl
+  - operator-3120-linkedin-url
 ---
 
 # Public Read-Ask Holds
@@ -18,7 +25,7 @@ tags: [up-jeffries, upjeffries, up_jeffries, read-ask, operator-3120-linkedin-ir
 The Operator supplied https://www.linkedin.com/in/cgaughan83/ for a named public lookup.
 
 Canonical key: `operator-3120-linkedin-irl`. Alias: `operator-3120-linkedin-url`.
-The canonical source record in this private repository is `public-holds/operator-3120-linkedin-irl.json`.
+The canonical source record in this repository is `public-holds/operator-3120-linkedin-irl.json`.
 
 ## Retrieval
 
@@ -30,7 +37,7 @@ The canonical source record in this private repository is `public-holds/operator
 
 This is a synchronous public data lookup. It does not enroll the caller, queue a mesh message, wake an agent, establish caller identity, or verify LinkedIn account ownership. Patella's general intake remains in maintenance mode. The private local mcp3120 estate broker is separate from the public web MCP.
 
-GALAHAD remains private: an outside reader cannot rely on a GitHub link into this repository. Give it the public lab discovery or direct read URL, or pass this routing text in the conversation. No authenticated repository contents are exposed by the hold route.
+GALAHAD is now public for Operator-directed review. Outside readers can read the source record here, or use the public lab discovery and direct read URL. The hold route still exposes only explicitly selected public records, not arbitrary repository contents.
 
 ## Updating a hold
 
