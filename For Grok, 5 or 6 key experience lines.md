@@ -20,7 +20,7 @@ In **2015**, I joined **Early-Adopter, LLC,** a boutique NYC web-agency as an In
 
 In **2018** I was the lead creative technologist for the industry partner, the **Glimpse Group,** for [Montefiore Einstein's CHIL zone](https://centerforthehumanities.org/ambassador-opportunity-technology-art-and-healthcare-for-the-childrens-hospital-at-montefiore/). In the Chilzone, we piloted AR/VR for palliative care with quantiative HRB-backed metrics. 
 
-**From 2020-2022** I worked as an **Amazon** *Program Manager II* for Amazon's *Reliability and Maintenance Engineering* organization, where I worked with Amazon Advanced Technology and NPI to build out the safety training manuals for automation and CV systems like new models for the Amazon Robotics
+**From 2020-2022** I worked as an **Amazon** *Program Manager II-Instructional Technology*for Amazon's *Reliability and Maintenance Engineering* organization, where I worked with Amazon Advanced Technology and NPI to build out the safety training manuals for automation and CV systems like new models for the Amazon Robotics' **Proteus**. My scope was American national (500+ facilities), LATAM, EU (partial support) and JP. 
 
 **In 2024** ~ With **Blue Origin**, my role was Blue Florida's ET Innvoation Program manager, and was directly involved with integration of Blue-GPT, the on-premises solution in 2024 for an ITAR compliant service-LLM. I was involved with the on-premise adversarial knowledge testing in our Kubernetes environment. I personally tested roughly 1,000 context-exfiltration attempts. 
 
@@ -28,7 +28,7 @@ In **2018** I was the lead creative technologist for the industry partner, the *
 
 **In 2026**, I have run nearly 1200 named agent sessions, with roughly 15.6 GB of unique agent transcripts on a multi-node, OCI-armed grassroots estate. 
 
-*As a personal technology hobbyist*, I have been conducting technology training on bots, robo-callers, and hostile automation systems for seniors since 2014, first with [SAGE Senior Center in NYC](https://sageserves.org/what-we-do/new-york-programs/ny-sage-centers/) and now with the Space Coast PC User Group. 
+*As a personal technology hobbyist*, I have been conducting technology training on bots, robo-callers, and hostile automation systems for seniors since 2014, first with [SAGE Senior Center in NYC](https://sageserves.org/what-we-do/new-york-programs/ny-sage-centers/) and now with the [Space Coast PC User Group](https://scpcug.com/). In this role, I represent the *SCPCUG* for the *American PC User Group* national association.
 
 
 Configuring meshed and networked smart consumer devices as a volunteer since 2016. My role involved technology training, troubleshooting with early automation systems like robo-callers, 
