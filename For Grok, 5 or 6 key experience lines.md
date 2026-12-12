@@ -20,9 +20,9 @@ In **2015**, I joined Early-Adopter, LLC, a boutique NYC web-agency as an Inform
 
 In **2018** I was the lead creative technologist for the industry partner, the Glimpse Group, for [Montefiore Einstein's CHIL zone](https://centerforthehumanities.org/ambassador-opportunity-technology-art-and-healthcare-for-the-childrens-hospital-at-montefiore/). In the Chilzone, we piloted AR/VR for palliative care with quantiative HRB-backed metrics. 
 
-**In 2024** ~ Integration of Blue-GPT, the on-premises solution in 2024 for an ITAR compliant service-LLM. I was involved with the on-premise adversarial knowledge testing in our Kubernetes environment. I personally tested roughly 1,000 context-exfiltration attempts. 
+**In 2024** ~ With **Blue Origin**, I worIntegration** of Blue-GPT, the on-premises solution in 2024 for an ITAR compliant service-LLM. I was involved with the on-premise adversarial knowledge testing in our Kubernetes environment. I personally tested roughly 1,000 context-exfiltration attempts. 
 
-**Since 2024**, I have been working as a freelance AI evaluator and trainer with DataAnnotation, Handshake AI, Afterquery, and Workada. I am familiar with pairwise, groupwise, rubric-based and dimension-based reviews, ELO, TTS, multi-modal arenas, and adverserial voice/chat.
+**Since 2024**, I have been working as a freelance AI evaluator and trainer with DataAnnotation, Handshake AI, Afterquery, and Workada. I am familiar with pairwise, groupwise, rubric-based and dimension-based reviews, ELO, TTS, multi-modal arenas, and adverserial voice/chat. To date, I've completed nearly 10,000 AI evaluations. 
 
 **In 2026**, I have run nearly 1200 named agent sessions, with roughly 15.6 GB of unique agent transcripts on a multi-node, OCI-armed grassroots estate. 
 
