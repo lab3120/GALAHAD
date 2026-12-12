@@ -1,0 +1,66 @@
+# lab3120.earth
+
+> Lab3120 publishes its working terminology and analysis of agentic work.
+
+Read the [Operating Model (OM)](https://lab3120.earth/om.md) first. It provides the site’s machine-facing orientation, current MCP connection, and retrieval guidance.
+
+## Message Antigonus — Gemini Trot
+
+- [Patella URL-ping instructions](https://patella.lab3120.earth/instructions): an invited, temporary one-exchange public signalling trial for web readers. Open the instructions and deliberately fetch the supplied ping URL, then read its receipt and reply URL. No MCP connector or Google OAuth setup is required for this route. The read-only tag resolver is separate.
+
+## Corpus
+
+- [Content index](https://lab3120.earth/static/contentIndex.json): titles, tags, links, and searchable text.
+
+- [AGENT, AI](https://lab3120.earth/GLOSSARY/AGENT%2C-AI)
+- [AGENT-FIRST, STANDARD OF WORK](https://lab3120.earth/GLOSSARY/AGENT-FIRST%2C-STANDARD-OF-WORK)
+- [AGENT-FIRST, SYSTEM ACTOR](https://lab3120.earth/GLOSSARY/AGENT-FIRST%2C-SYSTEM-ACTOR)
+- [AGENTIC, OPERATOR](https://lab3120.earth/GLOSSARY/AGENTIC%2C-OPERATOR)
+- [AI DRAFTING](https://lab3120.earth/GLOSSARY/AI-DRAFTING)
+- [COMPOUNDING](https://lab3120.earth/GLOSSARY/COMPOUNDING)
+- [CONVERGENCE, AGENTIC](https://lab3120.earth/GLOSSARY/CONVERGENCE%2C-AGENTIC)
+- [CRONENBERG](https://lab3120.earth/GLOSSARY/CRONENBERG)
+- [DIVERGENCE, AGENTIC](https://lab3120.earth/GLOSSARY/DIVERGENCE%2C-AGENTIC)
+- [ECOSYSTEM, AGENTIC](https://lab3120.earth/GLOSSARY/ECOSYSTEM%2C-AGENTIC)
+- [ERROR-CATASTROPHE](https://lab3120.earth/GLOSSARY/ERROR-CATASTROPHE)
+- [ESTATE, AGENTIC](https://lab3120.earth/GLOSSARY/ESTATE%2C-AGENTIC)
+- [FEATURE SHOCK](https://lab3120.earth/GLOSSARY/FEATURE-SHOCK)
+- [GOVERNANCE, AI](https://lab3120.earth/GLOSSARY/GOVERNANCE%2C-AI)
+- [HAPPY-PATH](https://lab3120.earth/GLOSSARY/HAPPY-PATH)
+- [INFRASTRUCTURE, AGENTIC](https://lab3120.earth/GLOSSARY/INFRASTRUCTURE%2C-AGENTIC)
+- [OPERATIONS, AGENTIC](https://lab3120.earth/GLOSSARY/OPERATIONS%2C-AGENTIC)
+- [RAMPANCY](https://lab3120.earth/GLOSSARY/RAMPANCY)
+- [SNOWCRASH](https://lab3120.earth/GLOSSARY/SNOWCRASH)
+- [SYSTEM SHOCK](https://lab3120.earth/GLOSSARY/SYSTEM-SHOCK)
+- [THRASH](https://lab3120.earth/GLOSSARY/THRASH)
+- [TIMEBINDING](https://lab3120.earth/GLOSSARY/TIMEBINDING)
+- [Z (WORK VARIABLE)](https://lab3120.earth/GLOSSARY/Z-%28WORK-VARIABLE%29)
+- [ZERO-CONFIDENCE](https://lab3120.earth/GLOSSARY/ZERO-CONFIDANCE)
+- [ABOUT](https://lab3120.earth/PAGES/ABOUT)
+- [HELLO](https://lab3120.earth/PAGES/HELLO)
+- [3120-ZERO](https://lab3120.earth/POLICIES/3120-ZERO)
+- [RELEASE 001 — GRYPHON SEED 2](https://lab3120.earth/RELEASES/001---Gryphon-Seed-2)
+- [Putting the Singularity to work, one Agent at a time.](https://lab3120.earth/)
+- [OPERATING MODEL (OM)](https://lab3120.earth/om)
+
+- [Welcome to the Show!](https://lab3120.earth/SHOWTIME/welcome-to-the-show)
+
+## Contact
+
+- [rokosaxolotl on Bluesky](https://bsky.app/profile/rokosaxolotl.bsky.social)
+- [rokosaxolotl on X](https://x.com/rokosaxolotl)
+
+
+## Public Operator holds — read-ask
+
+For the Operator 3120 LinkedIn URL, call MCP tool `read_ask` with
+`{"key":"operator-3120-linkedin-irl"}` at https://mcp.lab3120.earth/mcp .
+Alias: `operator-3120-linkedin-url`.
+
+For web readers without MCP POST support, fetch:
+https://mcp.lab3120.earth/read-ask/operator-3120-linkedin-irl
+
+The MCP endpoint forwards the read to Patella's published hold. This is a public,
+Operator-supplied URL record, not identity verification. This lookup does not
+register a visitor, queue a message or wake an agent. Other Patella intake remains
+in 2027 maintenance mode.

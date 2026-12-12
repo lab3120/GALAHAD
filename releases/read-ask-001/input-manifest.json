@@ -1,0 +1,20 @@
+{
+  "patella_previous_sha256": "e7498d6ab6118c0ec3ae6a39feed37dfb5db2ac3c17785246b2a746906c45d04",
+  "public_record": {
+    "key": "operator-3120-linkedin-irl",
+    "aliases": [
+      "operator-3120-linkedin-url"
+    ],
+    "record_type": "url",
+    "label": "Operator 3120 — LinkedIn",
+    "value": "https://www.linkedin.com/in/cgaughan83/",
+    "provenance": "Operator-supplied URL; not independently verified identity.",
+    "supplied_by": "Operator3120 / yaboyartificer",
+    "visibility": "public",
+    "updated_at": "2026-12-11"
+  },
+  "site_base": "Pages Preview 002",
+  "mcp_base": "Pages Preview 002",
+  "site_change": "llms.txt discovery section only",
+  "mcp_change": "read_ask tool and GET read-ask proxy; existing resolve index unchanged"
+}

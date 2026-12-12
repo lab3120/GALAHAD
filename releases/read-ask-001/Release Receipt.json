@@ -1,0 +1,39 @@
+{
+  "released_at": "2026-12-12T00:41:53.045086+00:00",
+  "site_production": "https://5d90ff9a.lab3120.pages.dev",
+  "mcp_production": "https://34d1b492.mcp-api.pages.dev",
+  "site_preview": "https://ef830f2b.lab3120.pages.dev",
+  "mcp_preview": "https://4675dc72.mcp-api.pages.dev",
+  "checks": [
+    {
+      "url": "https://lab3120.earth/llms.txt",
+      "status": 200,
+      "marker_found": true
+    },
+    {
+      "url": "https://lab3120.earth/HOME",
+      "status": 200,
+      "marker_found": true
+    },
+    {
+      "url": "https://lab3120.earth/",
+      "status": 200,
+      "marker_found": true
+    },
+    {
+      "url": "https://patella.lab3120.earth/",
+      "status": 200,
+      "marker_found": true
+    }
+  ],
+  "root_approved_cover_preserved": true,
+  "showtime_status": 410,
+  "patella_mode": "maintenance",
+  "package_manifest_unchanged": true,
+  "canonical_lookup": "https://mcp.lab3120.earth/read-ask/operator-3120-linkedin-irl",
+  "linkedin_url": "https://www.linkedin.com/in/cgaughan83/",
+  "mcp_verification": "Live Read-Ask Verification.json",
+  "patella_recovery": "Patella Release Receipt.json",
+  "cloudflare_recovery": "Recovery Targets.json",
+  "worked_through": "Preview redirect policy error corrected to Workers-supported manual handling before production publication."
+}

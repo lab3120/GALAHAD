@@ -1,0 +1,18 @@
+{
+  "name": "web-lab3120",
+  "version": "0.1.4",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "wrangler deploy --dry-run --outdir dist",
+    "testlocal": "node testlocal.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "wrangler": "4.163.0",
+    "miniflare": "5.20261116.0-beta"
+  }
+}

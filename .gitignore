@@ -4,3 +4,12 @@
 Thumbs.db
 Desktop.ini
 .DS_Store
+
+# Generated dependencies and caches
+node_modules/
+.wrangler/
+__pycache__/
+mcp-drybuild/
+
+# Generated site package is reproducible from recorded base + discovery section
+releases/*/site-public/

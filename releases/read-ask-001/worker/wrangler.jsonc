@@ -1,0 +1,8 @@
+{
+  "name": "web-lab3120",
+  "main": "worker.mjs",
+  "compatibility_date": "2026-11-16",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
+}

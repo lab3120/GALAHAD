@@ -1,0 +1,922 @@
+[
+  {
+    "path": "mcp-pages/_worker.js",
+    "sha256": "f2158a5ab3468037b178936774785b284ed819144010dd7207f0b4d8574f3c4b",
+    "bytes": 1487163
+  },
+  {
+    "path": "site-public/3120-Zero.html",
+    "sha256": "6b5066b4e0b46376e9758c0402590a38696358a616f21508bbfc58020719b7ac",
+    "bytes": 361
+  },
+  {
+    "path": "site-public/404.html",
+    "sha256": "a88c877aa907d9dd91c04a118a878539f2e8229f9f139614a2b38ee153b59f7e",
+    "bytes": 19996
+  },
+  {
+    "path": "site-public/_headers",
+    "sha256": "1dbbfec7523bc32d37b648a316ba0573498fd3be988d8f1df914930af4f1812d",
+    "bytes": 340
+  },
+  {
+    "path": "site-public/_routes.json",
+    "sha256": "206a2e9b38c5b6db677c426ae950f662ee2f9e2ce672f30b9aed233ce385b2cf",
+    "bytes": 70
+  },
+  {
+    "path": "site-public/_worker.js",
+    "sha256": "a953e405993086bb1db57b8612f222404a385caa73d1f49e145b5aeaf95297d8",
+    "bytes": 2999
+  },
+  {
+    "path": "site-public/About-Lab3120.html",
+    "sha256": "d0bd45a23b06885a9c627a216b698003b05009650ead39296d6fd6a64821da93",
+    "bytes": 340
+  },
+  {
+    "path": "site-public/agent,-AI.html",
+    "sha256": "f40e79db4f074c942ad18968030790e67da482e05c7eecee48e76a408d09f228",
+    "bytes": 361
+  },
+  {
+    "path": "site-public/agent-first-standard-of-work.html",
+    "sha256": "0c8cb403ebdced25caeb2b04be59a538ec473f7310d893a6049171fb768ee216",
+    "bytes": 421
+  },
+  {
+    "path": "site-public/agent-first-system-actor.html",
+    "sha256": "14cbf768e7342e175a18875b8147aab5a4fd974ab46ed754dae95ad059dd79d0",
+    "bytes": 409
+  },
+  {
+    "path": "site-public/AGENT-FIRST.html",
+    "sha256": "14cbf768e7342e175a18875b8147aab5a4fd974ab46ed754dae95ad059dd79d0",
+    "bytes": 409
+  },
+  {
+    "path": "site-public/agent.html",
+    "sha256": "f40e79db4f074c942ad18968030790e67da482e05c7eecee48e76a408d09f228",
+    "bytes": 361
+  },
+  {
+    "path": "site-public/agentic-convergence.html",
+    "sha256": "bc9c95838e7ee62d02555bd74f2ad87abec9940bcf57e6f6c3393d128821cf0a",
+    "bytes": 394
+  },
+  {
+    "path": "site-public/agentic-divergence.html",
+    "sha256": "b49cda1fdfa9def70444b7145b0a7308c95600af1ea19c10a2663c8a01a5cc77",
+    "bytes": 391
+  },
+  {
+    "path": "site-public/agentic-ecosystem.html",
+    "sha256": "1df80c4d8f0cc266c56c57907b7fffb817a5732fb022785b6f290d0d5d84f851",
+    "bytes": 388
+  },
+  {
+    "path": "site-public/agentic-infrastructure.html",
+    "sha256": "daeccd12465620e8a040efe7ef8bb8c27cfa51196c00693ede0ceff672ec4150",
+    "bytes": 403
+  },
+  {
+    "path": "site-public/agentic-operations.html",
+    "sha256": "5ffca6f93947df562dd795ae67dc980763fead3472b1a53ad86d1be79c6ce1d8",
+    "bytes": 391
+  },
+  {
+    "path": "site-public/agentic-operator.html",
+    "sha256": "b6e661ceacba3d66ba02570dd028629a079937c7589b85b3db44370a8085d0f5",
+    "bytes": 385
+  },
+  {
+    "path": "site-public/agentic-ops.html",
+    "sha256": "5ffca6f93947df562dd795ae67dc980763fead3472b1a53ad86d1be79c6ce1d8",
+    "bytes": 391
+  },
+  {
+    "path": "site-public/Agentic-Rampancy.html",
+    "sha256": "e2ab2fb3fe5761ea7094903186109aab4cdbb5c254697ac9640507491dca862e",
+    "bytes": 358
+  },
+  {
+    "path": "site-public/agenticestate.html",
+    "sha256": "92b927e1a431a104819427f2310d252db3124c7d4cddbd2ad86f5a7fa8430782",
+    "bytes": 379
+  },
+  {
+    "path": "site-public/AI-agent.html",
+    "sha256": "f40e79db4f074c942ad18968030790e67da482e05c7eecee48e76a408d09f228",
+    "bytes": 361
+  },
+  {
+    "path": "site-public/AI-Drafting.html",
+    "sha256": "cc9b100931f399b397b8050246ae0ec90d25c3b1a2bcba0cced9ae71f1f1213f",
+    "bytes": 367
+  },
+  {
+    "path": "site-public/AI-governance.html",
+    "sha256": "9ed29fab7be212dddd8c833cc5b0a129f4ff668ca85ce6c4d2247db24f67bccf",
+    "bytes": 376
+  },
+  {
+    "path": "site-public/Compounding.html",
+    "sha256": "4eae4e1f32140b941bc83009a2f9e0b4578f50eea1db9b47102f6129faf5ba11",
+    "bytes": 367
+  },
+  {
+    "path": "site-public/Convergence,-Agentic.html",
+    "sha256": "bc9c95838e7ee62d02555bd74f2ad87abec9940bcf57e6f6c3393d128821cf0a",
+    "bytes": 394
+  },
+  {
+    "path": "site-public/Cronenberg.html",
+    "sha256": "16825be0502ac8a7ea7c724639abd94c6211cbc0a2d56656b03c6ff4e54ff3ce",
+    "bytes": 364
+  },
+  {
+    "path": "site-public/Divergence,-Agentic.html",
+    "sha256": "b49cda1fdfa9def70444b7145b0a7308c95600af1ea19c10a2663c8a01a5cc77",
+    "bytes": 391
+  },
+  {
+    "path": "site-public/ecosystem,-agentic.html",
+    "sha256": "1df80c4d8f0cc266c56c57907b7fffb817a5732fb022785b6f290d0d5d84f851",
+    "bytes": 388
+  },
+  {
+    "path": "site-public/Error-Catastrophe.html",
+    "sha256": "3591bbe694f287e45611329225dc65edf9618d4b16351a0b08b429ff2e563e29",
+    "bytes": 385
+  },
+  {
+    "path": "site-public/estate.html",
+    "sha256": "92b927e1a431a104819427f2310d252db3124c7d4cddbd2ad86f5a7fa8430782",
+    "bytes": 379
+  },
+  {
+    "path": "site-public/Feature-Shock.html",
+    "sha256": "93896fca6cad3c6536326426d2dd7e0d1c452bae2d0928cb0d5d05eccb3a8e49",
+    "bytes": 373
+  },
+  {
+    "path": "site-public/GLOSSARY/AGENT,-AI.html",
+    "sha256": "dcbcd3ec281d405107a2d8397c296f08d0348b5e7df490a89ebd1587724a06d2",
+    "bytes": 39315
+  },
+  {
+    "path": "site-public/GLOSSARY/AGENT-FIRST,-STANDARD-OF-WORK.html",
+    "sha256": "5aa936c97caac3bd13f4da533079b7da55e7c2ae84183f8ae4b51cf324fe8250",
+    "bytes": 38292
+  },
+  {
+    "path": "site-public/GLOSSARY/AGENT-FIRST,-SYSTEM-ACTOR.html",
+    "sha256": "4012931452bed765b170b1ecfdeaed098a904d220dc3baf049e7ea5d71c51dbb",
+    "bytes": 39968
+  },
+  {
+    "path": "site-public/GLOSSARY/AGENTIC,-OPERATOR.html",
+    "sha256": "9d435055667564daf7294a29df53cd22ce2a78dc0575cb373cea6a44093739b5",
+    "bytes": 38092
+  },
+  {
+    "path": "site-public/GLOSSARY/AI-DRAFTING.html",
+    "sha256": "bcce6eb5a5ec70df00112d3aeffd051a181db0836233af718a468df86d68fc63",
+    "bytes": 35491
+  },
+  {
+    "path": "site-public/GLOSSARY/COMPOUNDING.html",
+    "sha256": "2b004560cf6f881da285732dda81889320fa300d1d6c0064f45b2e0f2524864a",
+    "bytes": 37262
+  },
+  {
+    "path": "site-public/GLOSSARY/CONVERGENCE,-AGENTIC.html",
+    "sha256": "202d5a8ca8bec389e2bf86afb8a4033808bc0fb60309ff4ccde3c5e14f57dd1d",
+    "bytes": 34832
+  },
+  {
+    "path": "site-public/GLOSSARY/CRONENBERG.html",
+    "sha256": "17aed19cc2a905e6db5612af8ce8fb3c8c87c5ac7c444b4abac6cadaf34d82ff",
+    "bytes": 37627
+  },
+  {
+    "path": "site-public/GLOSSARY/DIVERGENCE,-AGENTIC.html",
+    "sha256": "9400a773bd165142dd9d86b74dd895dac6e8fefc7cd6b761997715e27878d594",
+    "bytes": 35377
+  },
+  {
+    "path": "site-public/GLOSSARY/ECOSYSTEM,-AGENTIC.html",
+    "sha256": "f919d867ff23138f6927aab83e0038706c530cdd4c1d06340e2ad2b8190f7d60",
+    "bytes": 38315
+  },
+  {
+    "path": "site-public/GLOSSARY/ERROR-CATASTROPHE.html",
+    "sha256": "20a94b6fda792b7c2da547eddd79ddb52ce10956eb500488d5d2dffb66712455",
+    "bytes": 36497
+  },
+  {
+    "path": "site-public/GLOSSARY/ESTATE,-AGENTIC.html",
+    "sha256": "d9dfacf285450443cb13ac9a9cb100ea928e7f6f6e52431b869e048b40dbadce",
+    "bytes": 38222
+  },
+  {
+    "path": "site-public/GLOSSARY/FEATURE-SHOCK.html",
+    "sha256": "59a5d645da5a6611d3d40ddd963d720d8f9e0d536850128a2f7804fb91bc8b73",
+    "bytes": 33855
+  },
+  {
+    "path": "site-public/GLOSSARY/GOVERNANCE,-AI.html",
+    "sha256": "5c7980f90aeaa42c9f909b3e72672219af911f9568ae4212d2e4dc43c364bc88",
+    "bytes": 39358
+  },
+  {
+    "path": "site-public/GLOSSARY/HAPPY-PATH.html",
+    "sha256": "bcbad588fab0bb8db4f8523d5c3b8175725406c91a32b7804a88966e5cf407a3",
+    "bytes": 40359
+  },
+  {
+    "path": "site-public/GLOSSARY/index.html",
+    "sha256": "c209247145a7d269762b94cfe22a932ffebe898f1c74098374514829f504e154",
+    "bytes": 43081
+  },
+  {
+    "path": "site-public/GLOSSARY/INFRASTRUCTURE,-AGENTIC.html",
+    "sha256": "ecb58155270a9ab24a9571d7d1a23c15717e4415f5ae033a04d66a3870ea1696",
+    "bytes": 39314
+  },
+  {
+    "path": "site-public/GLOSSARY/OPERATIONS,-AGENTIC.html",
+    "sha256": "7c309043e144f291ce58af03574336b132e832910af3dc105556d122b44180c9",
+    "bytes": 38891
+  },
+  {
+    "path": "site-public/GLOSSARY/RAMPANCY.html",
+    "sha256": "1d7dc1c73def36290e74f3909470ee895aa07d34b71641f349595dbf1c88a40b",
+    "bytes": 37385
+  },
+  {
+    "path": "site-public/GLOSSARY/SNOWCRASH.html",
+    "sha256": "5c451a310cfbea2bf3cedeb5a6f5b2d9aad637371a02ac8c12990633083235dd",
+    "bytes": 37374
+  },
+  {
+    "path": "site-public/GLOSSARY/SYSTEM-SHOCK.html",
+    "sha256": "f46d0a9976f44fef7c8f66db3bda26d33ac970cbcc7225a97d37fcbc2bad34d0",
+    "bytes": 37319
+  },
+  {
+    "path": "site-public/GLOSSARY/THRASH.html",
+    "sha256": "539e5ff6662e4bed69599668e216f32458131da660759a486ffe5128ca9b75a9",
+    "bytes": 34114
+  },
+  {
+    "path": "site-public/GLOSSARY/TIMEBINDING.html",
+    "sha256": "7cce30e5201d7b92b3bf1bc5d4a169de444f7d236ff12e25e11d7901d2a5c838",
+    "bytes": 37874
+  },
+  {
+    "path": "site-public/GLOSSARY/Z-(WORK-VARIABLE).html",
+    "sha256": "58213ee8627ea2d6500135d779ab79ddc4b6b58eb3ce5c27e6108dec3f254e9e",
+    "bytes": 36352
+  },
+  {
+    "path": "site-public/GLOSSARY/ZERO-CONFIDANCE.html",
+    "sha256": "d85c5454666226f48dd1fabe92b01fe71f9f32d7f7fb9d2ce42a07821624aa39",
+    "bytes": 34045
+  },
+  {
+    "path": "site-public/GOVERNANCE,-AI.html",
+    "sha256": "9ed29fab7be212dddd8c833cc5b0a129f4ff668ca85ce6c4d2247db24f67bccf",
+    "bytes": 376
+  },
+  {
+    "path": "site-public/governance.html",
+    "sha256": "9ed29fab7be212dddd8c833cc5b0a129f4ff668ca85ce6c4d2247db24f67bccf",
+    "bytes": 376
+  },
+  {
+    "path": "site-public/Gryphon-Seed-2-release.html",
+    "sha256": "42fce216c07455f4fae42b5ff7df5666fff58579f662c80c949a909fbdf180b5",
+    "bytes": 394
+  },
+  {
+    "path": "site-public/happy-path.html",
+    "sha256": "8876bb2b8fd763227e24b25158f678d3f92bc2bc29207cdeaea6aca5b716a6d6",
+    "bytes": 364
+  },
+  {
+    "path": "site-public/HOME.html",
+    "sha256": "ed50dff7c95daac0145231cd4272b5c273244eb7f4d2025d6f51c3bf2b427217",
+    "bytes": 35839
+  },
+  {
+    "path": "site-public/How-to-read-our-docs.html",
+    "sha256": "6a95e60c7210df154fd1c19a6cd04920e8b1d05775746a08374234d89e11c00c",
+    "bytes": 340
+  },
+  {
+    "path": "site-public/index.css",
+    "sha256": "8b73b2da1d8aad191d096026796c85c3466bfa1833413325981354f3233a19c3",
+    "bytes": 41589
+  },
+  {
+    "path": "site-public/index.html",
+    "sha256": "cc442d8622d16f5b6b8f383a1752cd6c246ffeed5067c17abb20afafb355530b",
+    "bytes": 61019
+  },
+  {
+    "path": "site-public/index.xml",
+    "sha256": "11633592dcb57b226acd130a80ed402758359d977e36dc57a51af2c4072acb28",
+    "bytes": 4257
+  },
+  {
+    "path": "site-public/L3Z.html",
+    "sha256": "6b5066b4e0b46376e9758c0402590a38696358a616f21508bbfc58020719b7ac",
+    "bytes": 361
+  },
+  {
+    "path": "site-public/llms.txt",
+    "sha256": "2bc6fe9c513460dafe6e3f1d57319ab42a11fac7c242060d4ca82e1d59509460",
+    "bytes": 3473
+  },
+  {
+    "path": "site-public/om.html",
+    "sha256": "5c835c0ee707a1532ad1e4d98486db678d0b615d5a77589d9cf8e6dc68843507",
+    "bytes": 46448
+  },
+  {
+    "path": "site-public/om.md",
+    "sha256": "0bcc122f261767aaf85892e624116a23ff2026ada831fce7c96f2eb25a693324",
+    "bytes": 8168
+  },
+  {
+    "path": "site-public/Operator.html",
+    "sha256": "b6e661ceacba3d66ba02570dd028629a079937c7589b85b3db44370a8085d0f5",
+    "bytes": 385
+  },
+  {
+    "path": "site-public/PAGES/ABOUT.html",
+    "sha256": "01707e07f29f30d3e90aa77e1e4bed62b14d99159acbb56bbc1a72181c8dc70c",
+    "bytes": 45508
+  },
+  {
+    "path": "site-public/PAGES/HELLO.html",
+    "sha256": "c418d87b382b71d3d46cbaa7539bf4c4460ab1aa98fb1f6da1e844edac82ae1d",
+    "bytes": 34452
+  },
+  {
+    "path": "site-public/PAGES/index.html",
+    "sha256": "15222a8499f0d7e2e19ec6ef9f394a4ed7c3a18c714fd6b2ebfe1f47f6a4e306",
+    "bytes": 27510
+  },
+  {
+    "path": "site-public/POLICIES/3120-ZERO.html",
+    "sha256": "00c7974d568a465172d97062cc3136b57cba7899e7e0373783a4c44101e7e41d",
+    "bytes": 45754
+  },
+  {
+    "path": "site-public/POLICIES/index.html",
+    "sha256": "e93bc39282f3ce6f2d5264f18af1280b9da2ce2a240d95d6a379b87070c7b72a",
+    "bytes": 26922
+  },
+  {
+    "path": "site-public/postscript.js",
+    "sha256": "7a372a6c929c0e05ed7155905c62a8437cf0bca62fd285e1f3ec858321249d74",
+    "bytes": 37618
+  },
+  {
+    "path": "site-public/prescript.js",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "site-public/Rampancy.html",
+    "sha256": "e2ab2fb3fe5761ea7094903186109aab4cdbb5c254697ac9640507491dca862e",
+    "bytes": 358
+  },
+  {
+    "path": "site-public/RELEASES/001---Gryphon-Seed-2.html",
+    "sha256": "7d6d32ddf9cc2d60a0830f96a8a20a20d15b48cb20676df2ca1369279dd5f368",
+    "bytes": 41241
+  },
+  {
+    "path": "site-public/RELEASES/index.html",
+    "sha256": "40829f8b2bb6ef6f14904b78f3f6819fdc558889de6a8d9bfb6be4ebd4234b60",
+    "bytes": 27202
+  },
+  {
+    "path": "site-public/robots.txt",
+    "sha256": "27eeb54121fcc2c7b23e18e43d77efeea74875433c832b1fa4dce254831695c2",
+    "bytes": 71
+  },
+  {
+    "path": "site-public/sitemap.xml",
+    "sha256": "45be363f1592d23ef3b1c3dcfa9eea669ee0fdbcee13204db92c358af657bfb7",
+    "bytes": 3861
+  },
+  {
+    "path": "site-public/Snowcrash.html",
+    "sha256": "bed31400f37d1af92029b0c590ec9239d2760a6e0820a11c8de0d30ca66efb1c",
+    "bytes": 361
+  },
+  {
+    "path": "site-public/static/contentIndex.json",
+    "sha256": "5b04217a44a16ea62eccd7155dbb911a0154b81a5e6147ac3df7f9b0f377cadb",
+    "bytes": 66327
+  },
+  {
+    "path": "site-public/static/giscus/dark.css",
+    "sha256": "48b0c163db05f837ea30498e75eeb18e7c252e36a2c3b2d112e943804d6e856c",
+    "bytes": 4586
+  },
+  {
+    "path": "site-public/static/giscus/light.css",
+    "sha256": "3ff726ca53fd62a9e948ad578dd758fc0c9e2899fdad7f7b8b8690a86867a3bf",
+    "bytes": 4678
+  },
+  {
+    "path": "site-public/static/icon.png",
+    "sha256": "532d053e33c2c6bdefdd8145996cedc4be2fc32cfdac740c8488749457d131cf",
+    "bytes": 17368
+  },
+  {
+    "path": "site-public/static/icons/grid.svg",
+    "sha256": "5e1ba67b59ae27c188dcedad7c6cdabe7c9ca476f6a5f7b75b5091522d6b3203",
+    "bytes": 246
+  },
+  {
+    "path": "site-public/static/icons/layers.svg",
+    "sha256": "f09f8a0c02a9069445edfc2170b059e64f4b2ebf7e2484d07aaea46e5f6c7509",
+    "bytes": 253
+  },
+  {
+    "path": "site-public/static/icons/node.svg",
+    "sha256": "d2211132a8a3f4d22e841b7f45d078033a9c25becdfcec2e85e61e736cbd4477",
+    "bytes": 229
+  },
+  {
+    "path": "site-public/static/icons/orbit.svg",
+    "sha256": "2b5b0d7fd35b4e39f73f818cf9b92ae6112910791cd3baf35554753483f3261d",
+    "bytes": 290
+  },
+  {
+    "path": "site-public/static/icons/publish.svg",
+    "sha256": "ae787175aec95469705570e56c7aa10919c9da9f7b35b02afda8425d6e2fd443",
+    "bytes": 231
+  },
+  {
+    "path": "site-public/static/icons/signal.svg",
+    "sha256": "e85e6165f3efa451313f01062f6b4f3dbf0fa78c2704d4509e9a59949bce2647",
+    "bytes": 338
+  },
+  {
+    "path": "site-public/static/icons/upload.svg",
+    "sha256": "e87f3ac58dca0ac9fd97434cf2a61cf0a74caf273912083cdc438fe6a103c1ef",
+    "bytes": 216
+  },
+  {
+    "path": "site-public/static/og-image.png",
+    "sha256": "2d523d9347e1fd166445cfbed0ce944bf823800b538cb18d70d29dbc21ade781",
+    "bytes": 39281
+  },
+  {
+    "path": "site-public/static/social/001-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "36e4db4b9ea25508f6bb74e811cbe34fd69002b314a78aaee4997e6eac3e6d43",
+    "bytes": 1290012
+  },
+  {
+    "path": "site-public/static/social/002-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "24cc4f73e3ba7ca0716d2ec1a6b1604de228554cca90b7b91fe739371d246fe5",
+    "bytes": 2276945
+  },
+  {
+    "path": "site-public/static/social/003-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "400f5e083bbd5072cf3137f6f766f49564aa3c830e8ccb9af8aa194864ea1d00",
+    "bytes": 2312225
+  },
+  {
+    "path": "site-public/static/social/004-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "779bc489893e74b48cf763774ecba92d10a2f720beee14132bd132be90af2cf9",
+    "bytes": 1937799
+  },
+  {
+    "path": "site-public/static/social/005-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "f73e2dee1c6f96ebc8d463691e17e553bd49e1a063d778f8c34c3b8d5dc52021",
+    "bytes": 2451525
+  },
+  {
+    "path": "site-public/static/social/006-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "4c7f825bca060a2607a006372ef448d5923abab4e3af8f591d7fed2ee9eb9622",
+    "bytes": 1973707
+  },
+  {
+    "path": "site-public/static/social/007-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "0042308d89b102ab6babe23cca2b413f9c88a75795e79376dc95868cbbdcc0e5",
+    "bytes": 1957576
+  },
+  {
+    "path": "site-public/static/social/008-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "62824e61dbb62fc1b53584ca351cd16ba956ce5b199e0a24bae514a7823211fb",
+    "bytes": 2244977
+  },
+  {
+    "path": "site-public/static/social/009-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "7a630937eab1a6eb0d96e8eea75fc13bb7b2ebb348f175550b03520bbaffb1fd",
+    "bytes": 2344476
+  },
+  {
+    "path": "site-public/static/social/010-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "d178108085f713b7001fe371245fbcf6b04b1e83a747dbcda79bad312b5a4330",
+    "bytes": 1371968
+  },
+  {
+    "path": "site-public/static/social/011-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "e2f0a7edaa1afe5806b7b6f2f15715246027f687e1e8af622248fc0325ef7834",
+    "bytes": 1478094
+  },
+  {
+    "path": "site-public/static/social/012-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "597fb871dd038ec9c7671ed71fac66ecab556bc3680205100b54c945550022a3",
+    "bytes": 1111497
+  },
+  {
+    "path": "site-public/static/social/013-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "047d26fbc6b4b34a40ff8db4c0a9a3be79e520ed65d042b9a4ef32eb09d9b85c",
+    "bytes": 1970598
+  },
+  {
+    "path": "site-public/static/social/014-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "ff6186869da164c9b5484829923ced46e4a4225254c9740f99b3c16e34477eec",
+    "bytes": 2365686
+  },
+  {
+    "path": "site-public/static/social/015-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "03a7cc96eb0f7c3b201fc088694c8a985738397426ae9a2d5bd19bca7a88daac",
+    "bytes": 2173033
+  },
+  {
+    "path": "site-public/static/social/016-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "33d3a825fbbb39c94aac06bb83bf62783805106779c01295a6f13b0b0ceaace5",
+    "bytes": 1824577
+  },
+  {
+    "path": "site-public/static/social/017-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "6de878cb5acbca0531d60810f134cb71a206337160adf3dae6107ee2cbc60483",
+    "bytes": 2592968
+  },
+  {
+    "path": "site-public/static/social/018-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "1b2b219f7d9981f8052c6f9081a007738e3bff0bca7b6955ca4cb7c391bd8ea4",
+    "bytes": 1453701
+  },
+  {
+    "path": "site-public/static/social/019-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "6315722dd6692642b171203f7531d03e727cf981376cbd66f72431e76c0b52ab",
+    "bytes": 2140543
+  },
+  {
+    "path": "site-public/static/social/020-unknown-agents-umbroody-clarity-sessions-2026.png",
+    "sha256": "8ca8c0b98d999b69d01ef6df6bb8d4c90d16248a96c85238774a9df7ac951057",
+    "bytes": 1244843
+  },
+  {
+    "path": "site-public/System-Shock.html",
+    "sha256": "233f1134a66e2199a9e1b3d9c908fff6e41825a521f69095adc959a03872e240",
+    "bytes": 370
+  },
+  {
+    "path": "site-public/tags/3120-Zero.html",
+    "sha256": "a2b109451ed295b8eef000912886137a9e23304e3c7330fafbde33d22f86b22a",
+    "bytes": 27560
+  },
+  {
+    "path": "site-public/tags/about.html",
+    "sha256": "0e443d1efc072877ee709c760eaed00e2ad3d9237343152a3bbd1ef7a177ab11",
+    "bytes": 26907
+  },
+  {
+    "path": "site-public/tags/agentfirst.html",
+    "sha256": "ee49bef3558ef01d251d238525ad4d5928cbdd7ca71cc991f196908a9019e9c0",
+    "bytes": 28604
+  },
+  {
+    "path": "site-public/tags/agentfirstSOW.html",
+    "sha256": "996cf50f491c120900811d7b53cfffde69f4adddbc357b9cbdda3a0c46d1173b",
+    "bytes": 27242
+  },
+  {
+    "path": "site-public/tags/agentic-convergence.html",
+    "sha256": "802f77f426d1951fccc715aaee26121147ce46e3951fa9e67b50e56e92d53c88",
+    "bytes": 27360
+  },
+  {
+    "path": "site-public/tags/agentic-divergence.html",
+    "sha256": "965ae0ac725379772e76d7ac1279cedabd43c04661ecb9a89ffa1c885774d0e6",
+    "bytes": 27335
+  },
+  {
+    "path": "site-public/tags/agenticestate.html",
+    "sha256": "7bd222c052e479cef83bf898715f72d9482201edd08c3a441cee0a7d8d5404ec",
+    "bytes": 27202
+  },
+  {
+    "path": "site-public/tags/agenticinfrastructure.html",
+    "sha256": "df3e7811aafba839261c6036448408add0f9ada85deaeef22ece183f17a09fbf",
+    "bytes": 27492
+  },
+  {
+    "path": "site-public/tags/agenticoperations.html",
+    "sha256": "dbba08ec5798050f1e5db63822ce148926e3babd574bf71f1fb363f979c88536",
+    "bytes": 28150
+  },
+  {
+    "path": "site-public/tags/agenticoperator.html",
+    "sha256": "e90f56b417149259448ffeebc6b504e2913c1a018138653be7b71394586caa82",
+    "bytes": 27490
+  },
+  {
+    "path": "site-public/tags/ai-drafting.html",
+    "sha256": "187f359fef41d7d3e0e2f6392ebd14a2e7f9d3856f673d503b31b894c9e8dc71",
+    "bytes": 27158
+  },
+  {
+    "path": "site-public/tags/ai_agent.html",
+    "sha256": "a8f80c2b73ac6208e82ebef49cb5b66a2fffed9fbf3b2947063cd6ebdc45dda7",
+    "bytes": 27159
+  },
+  {
+    "path": "site-public/tags/ai_governance.html",
+    "sha256": "26658598725cc44bc26a0ae0c64ba5b40874a9c15abcdc456d9d31ab00ca8576",
+    "bytes": 27206
+  },
+  {
+    "path": "site-public/tags/axelos.html",
+    "sha256": "c4432f40c4028be3657860a2de5a6e3e1a5951e59c4ce55a3bf8d500ece067f5",
+    "bytes": 27177
+  },
+  {
+    "path": "site-public/tags/berkeley.html",
+    "sha256": "b1a54870b667c69c6d30f0f19923c57667530a8b7da0fcd52715c1d2b65159bd",
+    "bytes": 27343
+  },
+  {
+    "path": "site-public/tags/calque.html",
+    "sha256": "b10a4f0d2b7896f91791d2c083b5393fbd671d199a532aebddbe852e9aefd3bc",
+    "bytes": 27127
+  },
+  {
+    "path": "site-public/tags/compounding.html",
+    "sha256": "84a9fa239109c6efc6dc9922090595234d571a60ea774c647d764d3f86925b15",
+    "bytes": 27158
+  },
+  {
+    "path": "site-public/tags/cronenberg.html",
+    "sha256": "6f5f58cb2050185cf0b1a5863d51b044c5970c3d45ef76be594b332f5ef31091",
+    "bytes": 27133
+  },
+  {
+    "path": "site-public/tags/error-catastrophe.html",
+    "sha256": "19cd5ecf30b88fb846d8f23d804fe9ee7b6ebd9adb352ed97a81233794cb011e",
+    "bytes": 27308
+  },
+  {
+    "path": "site-public/tags/feature-shock.html",
+    "sha256": "7a436ab8333ebd08c1503b88fcb50d1937b58edb45cabbdcfc76fe2539d86f2c",
+    "bytes": 27208
+  },
+  {
+    "path": "site-public/tags/generalsemantics.html",
+    "sha256": "0f1f0ccd454b46e690c7d50eb9a65d2678e542e9044f62992febcd4d9b9cd357",
+    "bytes": 27353
+  },
+  {
+    "path": "site-public/tags/glossary_entry.html",
+    "sha256": "ce82198f828cfe3c0f41d1381cd713b100cb8838a9b10d4a5047e1a8b8214d5b",
+    "bytes": 43158
+  },
+  {
+    "path": "site-public/tags/gryphon.html",
+    "sha256": "3c58fdf91465ede0ff1cf9ac20e56493b8a4ab35ea3cc9a934161b24b29bb166",
+    "bytes": 44701
+  },
+  {
+    "path": "site-public/tags/happy-path.html",
+    "sha256": "a05b92fefbeb58e489abd2d53c22d7db1acae934ecacca717a2a0f3aa35f56a0",
+    "bytes": 27205
+  },
+  {
+    "path": "site-public/tags/happypath.html",
+    "sha256": "2d3424297a8ad2300b8b28c7fdb9f2efe8c75fc1941ba54993edc0cb51094d7a",
+    "bytes": 27184
+  },
+  {
+    "path": "site-public/tags/hello.html",
+    "sha256": "62bef3544bc7bc2ec14f18fe1561cf94571c8742c73fd879ff415fda7f9b9daf",
+    "bytes": 26923
+  },
+  {
+    "path": "site-public/tags/hitl-sculpted.html",
+    "sha256": "417e813d37d240200f9598ae5b963664a0e8cdfb8db3abf4ad42c5fbb6a00c80",
+    "bytes": 27187
+  },
+  {
+    "path": "site-public/tags/homepage.html",
+    "sha256": "ad325b773afbec332d74704eee624bc6dcd996859fe307de3eeda4b9c33a959c",
+    "bytes": 27398
+  },
+  {
+    "path": "site-public/tags/how-to-read-our-docs.html",
+    "sha256": "e16096d87daaf6217fa23cb7b5cb66d0d7f3558b47d4d940d653133e497c6180",
+    "bytes": 27238
+  },
+  {
+    "path": "site-public/tags/human-reviewed.html",
+    "sha256": "6d7811583e0e7a5f4e21d93b2dc144d4fe624e648ebd965b393282537e5bd861",
+    "bytes": 27208
+  },
+  {
+    "path": "site-public/tags/ibm.html",
+    "sha256": "b4880b8a9ec5a94eccb6ae92cad43b19058636418a85bfcfdf0806eaab87e83f",
+    "bytes": 27238
+  },
+  {
+    "path": "site-public/tags/index.html",
+    "sha256": "afe261e6397d2125310f05070ad23a8e120968499808958c21fadfbfc7929b9c",
+    "bytes": 106615
+  },
+  {
+    "path": "site-public/tags/infrastructure.html",
+    "sha256": "9acd18c7217d4c73b8f766d6c59f123d817fd394398a3ecff6faca39100232f7",
+    "bytes": 27345
+  },
+  {
+    "path": "site-public/tags/korzybski.html",
+    "sha256": "1b3ff9364d328fcf2ce3e63f659d3d5d708d29fe8b9aa257dc2b80ad3540f2d3",
+    "bytes": 27206
+  },
+  {
+    "path": "site-public/tags/lab3120-ai-publishing-policy.html",
+    "sha256": "e5fa0a77a0393c05b4c3a49f8116241908b2025cecaa42fadc485984ba0d0515",
+    "bytes": 27293
+  },
+  {
+    "path": "site-public/tags/lab3120.html",
+    "sha256": "9f6fb017c00f3d0c1a598e32d6788fa25a1a924b3fe5d86ed6c694e1de8a606c",
+    "bytes": 27377
+  },
+  {
+    "path": "site-public/tags/lussier.html",
+    "sha256": "439107128611b0dcc8b2f08e22af774e120a6ba78a3bbda00e0307daf7c9005c",
+    "bytes": 27080
+  },
+  {
+    "path": "site-public/tags/machine-guide.html",
+    "sha256": "6d525ae693746f5c137b3562c7777194296b6d0f961f6314ba99f80808ebc71b",
+    "bytes": 27187
+  },
+  {
+    "path": "site-public/tags/margulis.html",
+    "sha256": "6179841f3c3b945f03d97c782b17ac5b4e5d2e9b3f69e7617bc02434cbe5d1dd",
+    "bytes": 27027
+  },
+  {
+    "path": "site-public/tags/mezaros.html",
+    "sha256": "9739511cf48843d05a3329a1853093e5f0769de5fc5b43feadc2587b6a116cc2",
+    "bytes": 27142
+  },
+  {
+    "path": "site-public/tags/ncsc.html",
+    "sha256": "c3b416d98005232f993a4f457f58d5514ec35f4743409ea510797ec5e0714995",
+    "bytes": 27013
+  },
+  {
+    "path": "site-public/tags/om-md.html",
+    "sha256": "e1ccdc9aaecf7f8f90dba37977b1b0fed9d0c0b61584a3d9f651af463f444b36",
+    "bytes": 27019
+  },
+  {
+    "path": "site-public/tags/operator.html",
+    "sha256": "c68623af9759e4fe2d4550261c6996fa0c37c08d4eddbc725788c6293042718d",
+    "bytes": 27343
+  },
+  {
+    "path": "site-public/tags/page.html",
+    "sha256": "88f5d45c4a1ae482da33d28405d4cdddbc63eea45fb146bdf5d0e44ee18b3c3b",
+    "bytes": 28166
+  },
+  {
+    "path": "site-public/tags/rampancy.html",
+    "sha256": "76eb36537895ffe374d442976f6c533f4cbf993d34f2fd230e97a322018320ea",
+    "bytes": 27083
+  },
+  {
+    "path": "site-public/tags/release.html",
+    "sha256": "e6c5d8add4266cbbfddf84da6b9642c96c6b03322dc2306f16d5b4ea485e307a",
+    "bytes": 27132
+  },
+  {
+    "path": "site-public/tags/russell.html",
+    "sha256": "d7ddc30b49a435b7f6c375bf86de502fc41b27aaa4a2934e544eac55843e379b",
+    "bytes": 27138
+  },
+  {
+    "path": "site-public/tags/seed-2.html",
+    "sha256": "e16de952ed16ef4f5a3de60dcf01b441dad169824e46bb81f328e43bc1b201c9",
+    "bytes": 27111
+  },
+  {
+    "path": "site-public/tags/snowcrash.html",
+    "sha256": "766685c454e8341167812003feb9b87a8fa85780070423e6ac4e58e1e08c6b49",
+    "bytes": 35238
+  },
+  {
+    "path": "site-public/tags/surface_page.html",
+    "sha256": "a8ef7e262b9bf58053211062458ee5f315e0dd6bc22e91dc93ecb5729e4a8aca",
+    "bytes": 28986
+  },
+  {
+    "path": "site-public/tags/system-shock.html",
+    "sha256": "debcc5f35aab1e9988deb93eff665d4e57855c759e2b1bf0c7a319d3a0d5781d",
+    "bytes": 27253
+  },
+  {
+    "path": "site-public/tags/systemactor.html",
+    "sha256": "f1bec4a06cfe7c5dad78b23bae368498cd0ca446232829398089d4ae65236b29",
+    "bytes": 27188
+  },
+  {
+    "path": "site-public/tags/the-operator.html",
+    "sha256": "8f5f58eb47d691b3c182cd98e9b1f4cf3e522a7298a2adffe51ebcaa419826d8",
+    "bytes": 27054
+  },
+  {
+    "path": "site-public/tags/thegryphonglossary.html",
+    "sha256": "fa297bdfb72f902acc5604e7d7f74d244a26f5d202bd6cfadeaad5d13ae80e57",
+    "bytes": 43242
+  },
+  {
+    "path": "site-public/tags/thrash.html",
+    "sha256": "802e829cfffea1f4c79fc3a956d17a52b40d923734761d92afe6a411e8b309fa",
+    "bytes": 27033
+  },
+  {
+    "path": "site-public/tags/timebinding.html",
+    "sha256": "20748db3b253e2062505c82cc6916908b8e46f1ae0004ba296995a62faf99726",
+    "bytes": 27248
+  },
+  {
+    "path": "site-public/tags/work_variable.html",
+    "sha256": "fa40b538cb82e2768512733e3808ee2c435139222ea09486b132c0cdea3c5a7c",
+    "bytes": 27216
+  },
+  {
+    "path": "site-public/tags/zero-confidence.html",
+    "sha256": "e1da21f631c851b11c44417f7add6baad7ccd98a419e5cc7f9f48cca68cf33e8",
+    "bytes": 27258
+  },
+  {
+    "path": "site-public/the-entire-point.html",
+    "sha256": "14cbf768e7342e175a18875b8147aab5a4fd974ab46ed754dae95ad059dd79d0",
+    "bytes": 409
+  },
+  {
+    "path": "site-public/the-estate.html",
+    "sha256": "92b927e1a431a104819427f2310d252db3124c7d4cddbd2ad86f5a7fa8430782",
+    "bytes": 379
+  },
+  {
+    "path": "site-public/Thrash.html",
+    "sha256": "a01c51e2360822b4beb0bef85866052dbb758674056bce2456760c2b9ce6c8aa",
+    "bytes": 352
+  },
+  {
+    "path": "site-public/time-binding.html",
+    "sha256": "f07139397ecb983c355195aacb7a8499c9065eac12e5b224a5aca0325c78bdd8",
+    "bytes": 367
+  },
+  {
+    "path": "site-public/TIMEBINDING.html",
+    "sha256": "f07139397ecb983c355195aacb7a8499c9065eac12e5b224a5aca0325c78bdd8",
+    "bytes": 367
+  },
+  {
+    "path": "site-public/Z-(Work-Variable).html",
+    "sha256": "c5718c66057fd2eec0f8700fc19acb0a80074f0fcf6e3bb400189b83cfea0b05",
+    "bytes": 385
+  },
+  {
+    "path": "site-public/Z.html",
+    "sha256": "c5718c66057fd2eec0f8700fc19acb0a80074f0fcf6e3bb400189b83cfea0b05",
+    "bytes": 385
+  },
+  {
+    "path": "site-public/Zero-Confidence",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "bytes": 0
+  },
+  {
+    "path": "site-public/Zero-Confidence.html",
+    "sha256": "ee9e1bf065034db819f911a058bb4daa7baffa21829d7b668c22f524c31d8b2a",
+    "bytes": 379
+  }
+]

@@ -1,0 +1,344 @@
+{
+  "source": "https://lab3120.earth/static/contentIndex.json",
+  "source_sha256": "5b04217a44a16ea62eccd7155dbb911a0154b81a5e6147ac3df7f9b0f377cadb",
+  "documents": [
+    {
+      "title": "AGENT, AI",
+      "url": "https://lab3120.earth/GLOSSARY/AGENT%2C-AI",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "ai_agent",
+        "agentfirst",
+        "russell"
+      ]
+    },
+    {
+      "title": "AGENT-FIRST, STANDARD OF WORK",
+      "url": "https://lab3120.earth/GLOSSARY/AGENT-FIRST%2C-STANDARD-OF-WORK",
+      "tags": [
+        "agentfirst",
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "agentfirstSOW"
+      ]
+    },
+    {
+      "title": "AGENT-FIRST, SYSTEM ACTOR",
+      "url": "https://lab3120.earth/GLOSSARY/AGENT-FIRST%2C-SYSTEM-ACTOR",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "agentfirst",
+        "systemactor"
+      ]
+    },
+    {
+      "title": "AGENTIC, OPERATOR",
+      "url": "https://lab3120.earth/GLOSSARY/AGENTIC%2C-OPERATOR",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "operator",
+        "agenticoperator",
+        "ibm",
+        "berkeley",
+        "agenticoperations"
+      ]
+    },
+    {
+      "title": "AI DRAFTING",
+      "url": "https://lab3120.earth/GLOSSARY/AI-DRAFTING",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "ai-drafting",
+        "3120-Zero"
+      ]
+    },
+    {
+      "title": "COMPOUNDING",
+      "url": "https://lab3120.earth/GLOSSARY/COMPOUNDING",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "compounding"
+      ]
+    },
+    {
+      "title": "CONVERGENCE, AGENTIC",
+      "url": "https://lab3120.earth/GLOSSARY/CONVERGENCE%2C-AGENTIC",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "agentic-convergence"
+      ]
+    },
+    {
+      "title": "CRONENBERG",
+      "url": "https://lab3120.earth/GLOSSARY/CRONENBERG",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "cronenberg"
+      ]
+    },
+    {
+      "title": "DIVERGENCE, AGENTIC",
+      "url": "https://lab3120.earth/GLOSSARY/DIVERGENCE%2C-AGENTIC",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "agentic-divergence"
+      ]
+    },
+    {
+      "title": "ECOSYSTEM, AGENTIC",
+      "url": "https://lab3120.earth/GLOSSARY/ECOSYSTEM%2C-AGENTIC",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "margulis"
+      ]
+    },
+    {
+      "title": "ERROR-CATASTROPHE",
+      "url": "https://lab3120.earth/GLOSSARY/ERROR-CATASTROPHE",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "error-catastrophe"
+      ]
+    },
+    {
+      "title": "ESTATE, AGENTIC",
+      "url": "https://lab3120.earth/GLOSSARY/ESTATE%2C-AGENTIC",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "agenticestate",
+        "ncsc"
+      ]
+    },
+    {
+      "title": "FEATURE SHOCK",
+      "url": "https://lab3120.earth/GLOSSARY/FEATURE-SHOCK",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "feature-shock"
+      ]
+    },
+    {
+      "title": "GOVERNANCE, AI",
+      "url": "https://lab3120.earth/GLOSSARY/GOVERNANCE%2C-AI",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "ai_governance",
+        "lussier"
+      ]
+    },
+    {
+      "title": "HAPPY-PATH",
+      "url": "https://lab3120.earth/GLOSSARY/HAPPY-PATH",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "happy-path",
+        "happypath",
+        "mezaros"
+      ]
+    },
+    {
+      "title": "INFRASTRUCTURE, AGENTIC",
+      "url": "https://lab3120.earth/GLOSSARY/INFRASTRUCTURE%2C-AGENTIC",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "agenticinfrastructure",
+        "infrastructure",
+        "axelos"
+      ]
+    },
+    {
+      "title": "OPERATIONS, AGENTIC",
+      "url": "https://lab3120.earth/GLOSSARY/OPERATIONS%2C-AGENTIC",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "agenticoperations"
+      ]
+    },
+    {
+      "title": "RAMPANCY",
+      "url": "https://lab3120.earth/GLOSSARY/RAMPANCY",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "rampancy"
+      ]
+    },
+    {
+      "title": "SNOWCRASH",
+      "url": "https://lab3120.earth/GLOSSARY/SNOWCRASH",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash"
+      ]
+    },
+    {
+      "title": "SYSTEM SHOCK",
+      "url": "https://lab3120.earth/GLOSSARY/SYSTEM-SHOCK",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "system-shock",
+        "calque"
+      ]
+    },
+    {
+      "title": "THRASH",
+      "url": "https://lab3120.earth/GLOSSARY/THRASH",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "thrash"
+      ]
+    },
+    {
+      "title": "TIMEBINDING",
+      "url": "https://lab3120.earth/GLOSSARY/TIMEBINDING",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "generalsemantics",
+        "korzybski",
+        "timebinding"
+      ]
+    },
+    {
+      "title": "Z (WORK VARIABLE)",
+      "url": "https://lab3120.earth/GLOSSARY/Z-(WORK-VARIABLE)",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "work_variable"
+      ]
+    },
+    {
+      "title": "ZERO-CONFIDENCE",
+      "url": "https://lab3120.earth/GLOSSARY/ZERO-CONFIDANCE",
+      "tags": [
+        "glossary_entry",
+        "thegryphonglossary",
+        "gryphon",
+        "snowcrash",
+        "zero-confidence"
+      ]
+    },
+    {
+      "title": "Putting the Singularity to work. With Governance!",
+      "url": "https://lab3120.earth/HOME",
+      "tags": [
+        "lab3120",
+        "homepage",
+        "gryphon"
+      ]
+    },
+    {
+      "title": "ABOUT",
+      "url": "https://lab3120.earth/PAGES/ABOUT",
+      "tags": [
+        "surface_page",
+        "page",
+        "about",
+        "the-operator"
+      ]
+    },
+    {
+      "title": "HELLO",
+      "url": "https://lab3120.earth/PAGES/HELLO",
+      "tags": [
+        "surface_page",
+        "page",
+        "how-to-read-our-docs",
+        "hello"
+      ]
+    },
+    {
+      "title": "3120-ZERO",
+      "url": "https://lab3120.earth/POLICIES/3120-ZERO",
+      "tags": [
+        "3120-Zero",
+        "lab3120-ai-publishing-policy"
+      ]
+    },
+    {
+      "title": "RELEASE 001 — GRYPHON SEED 2",
+      "url": "https://lab3120.earth/RELEASES/001---Gryphon-Seed-2",
+      "tags": [
+        "surface_page",
+        "page",
+        "release",
+        "gryphon",
+        "seed-2",
+        "snowcrash"
+      ]
+    },
+    {
+      "title": "Gone flocking. — Lab3120",
+      "url": "https://lab3120.earth/",
+      "tags": [
+        "lab3120",
+        "homepage",
+        "gryphon"
+      ]
+    },
+    {
+      "title": "OPERATING MODEL (OM)",
+      "url": "https://lab3120.earth/om",
+      "tags": [
+        "surface_page",
+        "machine-guide",
+        "om-md",
+        "human-reviewed",
+        "hitl-sculpted"
+      ]
+    }
+  ]
+}

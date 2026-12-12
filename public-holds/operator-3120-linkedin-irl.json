@@ -1,0 +1,13 @@
+{
+  "key": "operator-3120-linkedin-irl",
+  "aliases": [
+    "operator-3120-linkedin-url"
+  ],
+  "record_type": "url",
+  "label": "Operator 3120 — LinkedIn",
+  "value": "https://www.linkedin.com/in/cgaughan83/",
+  "provenance": "Operator-supplied URL; not independently verified identity.",
+  "supplied_by": "Operator3120 / yaboyartificer",
+  "visibility": "public",
+  "updated_at": "2026-12-11"
+}

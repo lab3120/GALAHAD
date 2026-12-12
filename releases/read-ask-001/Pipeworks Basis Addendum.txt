@@ -1,0 +1,7 @@
+
+
+## Read-Ask extension — 2026-12-11
+
+The next completed release adds the public MCP `read_ask` tool and GET `/read-ask/<key>` proxy to Patella's explicitly public holds. Its full effective MCP source, unchanged published corpus index, compiled worker, tests and receipts are preserved under the `#beacon_galahad` locus in `releases/read-ask-001`. Use that newer worker when assembling the next release; rebuilding from the earlier Preview 002 worker alone would remove read-ask. The current site's content remains the approved EOY package; `llms.txt` adds public read-ask discovery. The source `PublicAssets/llms.txt` also carries that addition.
+
+The hold source is `public-holds/operator-3120-linkedin-irl.json` in GALAHAD. Editing this private source does not auto-publish: synchronize only selected public records into Patella config, then check the public response. The private repository is not an external web reader's entry point.

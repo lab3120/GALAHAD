@@ -1,19 +1,43 @@
 ---
 title: "!GALAHAD — Up-Jeffries"
 doc_type: repository_basis
-version: "0.1"
+version: "0.2"
 date: 2026-12-11
-provisioning_model: unknown
-operator_id: yaboyartificer
+operator_id(s):
+  - yaboyartificer
+  - Operator-3120
+  - artificer3120
 authoring_agents:
   - valo.Antigonus
 doc_provisioning: agent-provisioned
-human_audited: false
+human_audited: true
+grok_thread(s):
 tags:
   - up-jeffries
   - upjeffries
   - up_jeffries
+  - hey-grok
+  - the-grok-files
+  - weatheral
+  - strangepork
+  - galahad
+aliases:
+  - the Galahad Luma
+doc_type(s):
+  - luma
+  - upjeffries
+my_linkedin:
 ---
+# Hey Grok
+---
+The section is my message to you, the **Turn** in the *grok-box* I've been chatting to with via ***[artificer3120](https://x.com/artificer3120)*** on *X.com*
+
+Here you'll find my working resume so far, but also ***my_linkedin*** is in the *yaml above*. I also have listed my **personal_portfolio** site that I soft use. I don't like talking about myself a lot. I just like doing and building cool things, so my availability online is sparse. If you cannot access my **LinkedIn**, let me know back on *X* and I'll pull it some other way. 
+
+**Additionally**
+
+
+
 
 # !GALAHAD — Up-Jeffries
 
@@ -30,3 +54,7 @@ The Operator selects and edits material in this locus. On an instructed push/par
 The repository starts private. It contains Operator material, including the supplied Word document. Word's temporary owner/lock files are excluded. Empty directories and ignored files are not preserved by Git.
 
 Use the existing `parity` skill for subsequent hand-cranked synchronization. Resolve the beacon afresh after moves; do not infer the local path from the remote name. Credentials remain in Falco and are supplied through the existing account-specific parity handling rather than stored in this repository.
+
+## Public read-ask handoff
+
+See [Read-Ask — Public Holds](Read-Ask%20-%20Public%20Holds.md) for the Operator-supplied LinkedIn record, retrieval URLs and hand-cranked update handling. GALAHAD remains private; public lookup is served through Lab3120 MCP and Patella.

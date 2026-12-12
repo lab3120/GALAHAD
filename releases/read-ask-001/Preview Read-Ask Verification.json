@@ -1,0 +1,21 @@
+{
+  "checked_at": "2026-12-12T00:40:18.685499+00:00",
+  "base": "https://4675dc72.mcp-api.pages.dev",
+  "checks": [
+    "GET canonical key",
+    "GET alias",
+    "404 unknown key",
+    "400 malformed key",
+    "MCP initialize",
+    "MCP tools/list resolve+read_ask",
+    "MCP read_ask both keys",
+    "MCP unknown key returns error",
+    "existing HOME resolution",
+    "SHOWTIME excluded"
+  ],
+  "result": "passed",
+  "server": {
+    "name": "web-lab3120",
+    "version": "0.1.5"
+  }
+}

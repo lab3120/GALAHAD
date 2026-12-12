@@ -1,0 +1,10 @@
+{
+  "service": "patella-3120",
+  "mode": "maintenance",
+  "backup": "/home/ubuntu/patella-3120/release-backups/public-read-ask-001",
+  "database_rows_before": 3,
+  "database_rows_after": 3,
+  "code_sha256": "fe6289b876c891bcb3e58c0410819380f898937c29d7eec71cff3768727cd7ed",
+  "secrets": "Config and database recovery copies remain on-host, mode 0600.",
+  "released_at": "2026-12-12T00:36:46.618041+00:00"
+}

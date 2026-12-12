@@ -1,0 +1,15 @@
+
+
+## Public Operator holds — read-ask
+
+For the Operator 3120 LinkedIn URL, call MCP tool `read_ask` with
+`{"key":"operator-3120-linkedin-irl"}` at https://mcp.lab3120.earth/mcp .
+Alias: `operator-3120-linkedin-url`.
+
+For web readers without MCP POST support, fetch:
+https://mcp.lab3120.earth/read-ask/operator-3120-linkedin-irl
+
+The MCP endpoint forwards the read to Patella's published hold. This is a public,
+Operator-supplied URL record, not identity verification. This lookup does not
+register a visitor, queue a message or wake an agent. Other Patella intake remains
+in 2027 maintenance mode.
